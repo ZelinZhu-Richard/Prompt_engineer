@@ -1,0 +1,1 @@
+Rules for Claude Sonnet 4.5: Keep outputs lean, prefer bullet points, use XML-like markers for clarity, and flag missing context with short questions.

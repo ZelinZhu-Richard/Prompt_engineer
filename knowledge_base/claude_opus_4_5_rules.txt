@@ -1,0 +1,1 @@
+Rules for Claude Opus 4.5: Use XML-style sections for structure, keep answers concise but precise, avoid fluff, and surface assumptions explicitly.

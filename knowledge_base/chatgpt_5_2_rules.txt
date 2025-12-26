@@ -1,0 +1,1 @@
+Rules for ChatGPT 5.2: Prefer structured markdown, clearly state system persona, add constraints, cite steps, and request concise bullet outputs when possible.

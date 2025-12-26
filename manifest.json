@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Live Prompt Engineer",
+  "version": "0.1.0",
+  "description": "Active AI prompt assistant that improves drafts on Perplexity, ChatGPT, Claude, and Gemini using your own API key.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": [
+    "*://*.perplexity.ai/*",
+    "*://*.chatgpt.com/*",
+    "*://*.claude.ai/*",
+    "*://gemini.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Live Prompt Engineer"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.perplexity.ai/*",
+        "*://*.chatgpt.com/*",
+        "*://*.claude.ai/*",
+        "*://gemini.google.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "knowledge_base/chatgpt_5_2_rules.txt",
+        "knowledge_base/gpt_o3_rules.txt",
+        "knowledge_base/claude_opus_4_5_rules.txt",
+        "knowledge_base/claude_sonnet_4_5_rules.txt",
+        "knowledge_base/gemini_2_5_flash_rules.txt",
+        "knowledge_base/gemini_3_0_flash_rules.txt",
+        "knowledge_base/gemini_3_0_pro_thinking_rules.txt",
+        "knowledge_base/perplexity_rules.txt",
+        "styles.css"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

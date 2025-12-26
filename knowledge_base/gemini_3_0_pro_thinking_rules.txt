@@ -1,0 +1,1 @@
+Rules for Gemini 3.0 Pro Thinking: Encourage structured reasoning, propose intermediate steps, and request confirmations before final outputs.

@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Live Prompt Engineer - Options</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Live Prompt Engineer Settings</h1>
+      <div class="field">
+        <label for="provider">Provider</label>
+        <select id="provider">
+          <option value="openai">OpenAI (chat/completions)</option>
+          <option value="anthropic">Anthropic (messages)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="apiKey">API Key</label>
+        <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off" />
+        <div class="hint">
+          Stored locally via chrome.storage.local (never synced). Required for both providers.
+        </div>
+      </div>
+      <div class="field">
+        <label for="context">Global Context (e.g., "I am a high school researcher interested in ML").</label>
+        <textarea id="context" placeholder="Who you are, goals, tone preferences"></textarea>
+        <div class="hint">Appended to every system prompt as persona guidance.</div>
+      </div>
+      <button id="saveBtn">Save Settings</button>
+      <div id="status" class="status"></div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>
